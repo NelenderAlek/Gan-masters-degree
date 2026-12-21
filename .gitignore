@@ -1,5 +1,5 @@
-.venv 
-__pycache__
-test.ipynb
-predictions_2
-Articles
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+results/*.csv
